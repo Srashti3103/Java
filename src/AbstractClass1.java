@@ -1,5 +1,7 @@
 //Abstract class
 abstract class VehicleAbs{
+	
+	
 	int speed = 0;//instance variable 
 	
 	//Abstract method(without body)
